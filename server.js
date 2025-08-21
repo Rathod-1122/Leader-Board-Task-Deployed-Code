@@ -1,5 +1,6 @@
 const express = require('express')
 const cors = require('cors')
+const path = require('path')
 const mongoose = require('mongoose')
 
 const app = express();
@@ -30,3 +31,7 @@ connectTOMDB();
 app.use('/', require('./routes/AddUser'))
 app.use('/', require('./routes/GetUsersList'))
 app.use('/', require('./routes/ClaimPointsForUser'))
+
+
+// Code for Deployment
+app.use(express.static(path.join(__dirname, 'userinterface/build')));

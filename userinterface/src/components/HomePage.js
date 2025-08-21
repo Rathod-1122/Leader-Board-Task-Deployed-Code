@@ -3,7 +3,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import axios from 'axios'
 
 function HomePage() {
-  axios.defaults.baseURL = 'http://localhost:4000';
+  // axios.defaults.baseURL = 'http://localhost:4000';
 
   let nameInputRef = useRef();
   let selectedUserRef = useRef();
