@@ -1,0 +1,264 @@
+.App {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  width: 70%;
+  border: 1px solid #eee;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  background-color: #ccc;
+
+}
+
+.selectAndClaimPointsContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  border-radius: 3px;
+  background-color: white;
+}
+
+.selectUserContainer {
+  margin: 20px;
+}
+
+.selectUserContainer label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.selectUserContainer select {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.selectUserContainer select:hover {
+  background-color: #f0f0f0;
+}
+
+.selectUserContainer option {
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+
+}
+
+.selectUserContainer select:focus {
+  outline: none;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+}
+
+.claimPointsContainer {
+  margin: 5px;
+}
+
+.claimPointsContainer button {
+  padding: 10px 20px;
+  background-color: mediumslateblue;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.3);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.usersListTableContainer {
+  width: 50%;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.usersListTableContainer table {
+  font-size: medium;
+  width: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.637);
+  display: inline-block;
+  height: 200px;
+  overflow-y: auto;
+  border-collapse: collapse;
+}
+
+.usersListTableContainer table thead {
+  position: sticky;
+  top: 0px;
+  background-color: #f2f2f2;
+  border: #ccc;
+  z-index: 1;
+}
+
+.usersListTableContainer th,
+.usersListTableContainer td {
+  padding: 15px;
+  border: 1px solid #ccc;
+}
+
+.usersListTableContainer th,
+td {
+  background-color: white;
+}
+
+.addUserFormContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 10px;
+  width: 100%;
+  max-width: 400px;
+
+}
+
+.addUserFormContainer form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 60%;
+  max-width: 400px;
+  background-color: mediumslateblue;
+
+}
+
+form legend {
+  font-size: large;
+  font-weight: 600;
+}
+
+form label {
+  display: inline-block;
+  width: 100px;
+}
+
+form button {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+form input {
+  width: 80%;
+  border-radius: 5px;
+  border: none;
+  margin: 5px 0;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+form button:hover {
+  background-color: rgb(52, 24, 231);
+  font-size: medium;
+  color: white;
+  cursor: pointer;
+}
+
+
+.leaderBoardContainer table {
+  padding: 20px;
+  width: auto;
+  border-radius: 10px;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.3);
+  margin: 10px auto;
+}
+
+table caption {
+  font-size: 1.5em;
+  margin: 10px;
+  font-weight: bold;
+}
+
+table th,
+td {
+  padding: 10px;
+}
+
+table tr:hover {
+  border-radius: 3px;
+  border-bottom: 1px solid #ccc;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.7);
+  background-color: #ccc;
+}
+
+/* Responsive Styles */
+
+@media (max-width: 320px) {
+  .App {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  body {
+    font-size: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mainContainer {
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+
+  }
+
+  .usersListTableContainer {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+  }
+
+  .usersListTableContainer table {
+    width: 100%;
+    border: 1px solid #ccc;
+    display: inline-block;
+    height: 200px;
+    border-collapse: collapse;
+  }
+
+  .addUserFormContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .addUserFormContainer form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 95%;
+    max-width: 400px;
+    background-color: mediumslateblue;
+  }
+
+  .addUserFormContainer form input {
+    width: 60%;
+  }
+
+}
